@@ -10,10 +10,10 @@ Codificación
 
 Obs.: Teniendo en cuenta esto, es necesario crear las sequencias "code" para las tablas que ya se tienen: furniture, furniture_family, subject. Los cambios en la programacion que sean necesario me encargo yo y luego te paso, lo importante es que a partir de ahora sigas esta regla para lo que tenes asignado --> "Crear Usuarios".
 
-**Crear Usuarios.**
-1. Paquete: rentFur.user
-2. Clases:
-   a. UserController 
+**Crear Usuarios.**\n
+1. Paquete: rentFur.user\n
+2. Clases:\n
+   a. UserController\n 
    b. UserCreate
 
 Obs.: Para asignar el cargo (position) vas a necesitar tener ya unos cargos creados. Por el momento podes crearlos por Base de Datos nomas y en tu vista de creación de usuarios debes consultar "position" para asignar el cargo vía "ComboBox"
