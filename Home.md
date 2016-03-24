@@ -6,3 +6,6 @@ Codificación
 * Luego para insertar el codigo durante la creacion hacemos esto en la sentencia "insert":
    "insert into tabla (id, code) values (nextval('tabla_seq'), LPAD(nextval('table_code_seq')::text, 4, '0'))"
 * Con eso se ejecuta la secuencia y se agregan ceros a la izquierda hasta que el string sea de longitud 4.
+
+
+Obs.: Teniendo en cuenta esto, es necesario crear las sequencias "code" para las tablas que ya se tienen: furniture, furniture_family, subject. Los cambios en la programacion que sean necesario me encargo yo y luego te paso, lo importante es que a partir de ahora sigas esta regla para lo que tenes asignado --> "Crear Usuarios".
